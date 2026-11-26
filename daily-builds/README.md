@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 76 / 100 complete
+**Progress:** 77 / 100 complete
 
-`█████████████████████████████████████████████████████████████████████████ 76%`
+`█████████████████████████████████████████████████████████████████████████ 77%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -122,3 +122,5 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 | 075 | [PII Redaction Playground](./day-075-pii-redaction-playground) | Recursive JSON transformation, explicit redaction, defensive parsing and Python tests | Complete |
 
 | 076 | [JWT Claim Inspector](./day-076-jwt-claim-inspector) | Defensive JWT decoding, untrusted claim inspection, deterministic time checks and Python tests | Complete |
+
+| 077 | [File Permission Explainer](./day-077-file-permission-explainer) | Octal validation, bit masks, directory semantics and exhaustive Python tests | Complete |

@@ -148,3 +148,5 @@ sharing   → honest work without exposing private client code
 | 075 | [PII Redaction Playground](./daily-builds/day-075-pii-redaction-playground) | Recursive JSON transformation, explicit redaction, defensive parsing and Python tests |
 
 | 076 | [JWT Claim Inspector](./daily-builds/day-076-jwt-claim-inspector) | Defensive JWT decoding, untrusted claim inspection, deterministic time checks and Python tests |
+
+| 077 | [File Permission Explainer](./daily-builds/day-077-file-permission-explainer) | Octal validation, bit masks, directory semantics and exhaustive Python tests |

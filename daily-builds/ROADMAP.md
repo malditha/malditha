@@ -83,7 +83,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 074 | Nov 12, 2026 | Secret Leak Pattern Scanner | Security & privacy | Complete |
 | 075 | Nov 13, 2026 | PII Redaction Playground | Security & privacy | Complete |
 | 076 | Nov 14, 2026 | JWT Claim Inspector | Security & privacy | Complete |
-| 077 | Nov 15, 2026 | File Permission Explainer | Security & privacy | Planned |
+| 077 | Nov 26, 2026 | File Permission Explainer | Security & privacy | Complete |
 | 078 | Nov 16, 2026 | Dependency Risk Checklist | Security & privacy | Planned |
 | 079 | Nov 17, 2026 | Session Timeout Calculator | Security & privacy | Planned |
 | 080 | Nov 18, 2026 | Backup Encryption Checklist | Security & privacy | Planned |
