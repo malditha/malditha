@@ -152,3 +152,5 @@ sharing   → honest work without exposing private client code
 | 077 | [File Permission Explainer](./daily-builds/day-077-file-permission-explainer) | Octal validation, bit masks, directory semantics and exhaustive Python tests |
 
 | 078 | [Dependency Risk Checklist](./daily-builds/day-078-dependency-risk-checklist) | Conservative dependency parsing, supply-chain review signals, explicit tool boundaries and Python tests |
+
+| 079 | [Session Timeout Calculator](./daily-builds/day-079-session-timeout-calculator) | Session-policy modeling, defensive JSON validation, deterministic boundary calculations and Python tests |

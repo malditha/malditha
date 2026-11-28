@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 78 / 100 complete
+**Progress:** 79 / 100 complete
 
-`██████████████████████████████████████████████████████████████████████████ 78%`
+`███████████████████████████████████████████████████████████████████████████ 79%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -126,3 +126,5 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 | 077 | [File Permission Explainer](./day-077-file-permission-explainer) | Octal validation, bit masks, directory semantics and exhaustive Python tests | Complete |
 
 | 078 | [Dependency Risk Checklist](./day-078-dependency-risk-checklist) | Conservative dependency parsing, supply-chain review signals, explicit tool boundaries and Python tests | Complete |
+
+| 079 | [Session Timeout Calculator](./day-079-session-timeout-calculator) | Session-policy modeling, defensive JSON validation, deterministic boundary calculations and Python tests | Complete |

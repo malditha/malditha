@@ -1,0 +1,6 @@
+{
+  "idle_timeout_minutes": 30,
+  "absolute_timeout_minutes": 480,
+  "idle_elapsed_minutes": 10,
+  "session_age_minutes": 120
+}
