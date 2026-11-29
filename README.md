@@ -30,7 +30,7 @@
 
 One small, original project built in public each day—working code, documentation, and tests when applicable. No client code, copied tutorials, empty placeholders, or contribution farming.
 
-**Progress:** Day 065 of 100 · August 31–December 8, 2026
+**Progress:** Day 080 of 100 · August 31–December 8, 2026
 
 | Day | Project | Focus |
 | --- | --- | --- |
@@ -154,3 +154,6 @@ sharing   → honest work without exposing private client code
 | 078 | [Dependency Risk Checklist](./daily-builds/day-078-dependency-risk-checklist) | Conservative dependency parsing, supply-chain review signals, explicit tool boundaries and Python tests |
 
 | 079 | [Session Timeout Calculator](./daily-builds/day-079-session-timeout-calculator) | Session-policy modeling, defensive JSON validation, deterministic boundary calculations and Python tests |
+
+
+| 080 | [Backup Encryption Checklist](./daily-builds/day-080-backup-encryption-checklist) | Defensive JSON validation, data-minimized backup reviews, deterministic security control evaluation and Python tests |

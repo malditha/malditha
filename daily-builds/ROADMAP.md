@@ -86,7 +86,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 077 | Nov 26, 2026 | File Permission Explainer | Security & privacy | Complete |
 | 078 | Nov 27, 2026 | Dependency Risk Checklist | Security & privacy | Complete |
 | 079 | Nov 28, 2026 | Session Timeout Calculator | Security & privacy | Complete |
-| 080 | Nov 18, 2026 | Backup Encryption Checklist | Security & privacy | Planned |
+| 080 | Nov 29, 2026 | Backup Encryption Checklist | Security & privacy | Complete |
 | 081 | Nov 19, 2026 | Command Palette UI | UI engineering & accessibility | Planned |
 | 082 | Nov 20, 2026 | Empty State Gallery | UI engineering & accessibility | Planned |
 | 083 | Nov 21, 2026 | Loading State Lab | UI engineering & accessibility | Planned |

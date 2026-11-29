@@ -1,0 +1,10 @@
+{
+  "backup_id": "photos-weekly",
+  "sensitivity": "confidential",
+  "at_rest_encrypted": true,
+  "in_transit_encrypted": true,
+  "key_stored_separately": true,
+  "key_recovery_documented": true,
+  "restore_tested": true,
+  "restore_test_result": "passed"
+}
