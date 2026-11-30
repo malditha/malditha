@@ -30,7 +30,7 @@
 
 One small, original project built in public each day—working code, documentation, and tests when applicable. No client code, copied tutorials, empty placeholders, or contribution farming.
 
-**Progress:** Day 080 of 100 · August 31–December 8, 2026
+**Progress:** Day 081 of 100 · August 31–December 8, 2026
 
 | Day | Project | Focus |
 | --- | --- | --- |
@@ -157,3 +157,6 @@ sharing   → honest work without exposing private client code
 
 
 | 080 | [Backup Encryption Checklist](./daily-builds/day-080-backup-encryption-checklist) | Defensive JSON validation, data-minimized backup reviews, deterministic security control evaluation and Python tests |
+
+
+| 081 | [Command Palette UI](./daily-builds/day-081-command-palette-ui) | Accessible dialogs and listboxes, keyboard focus management, responsive UI, JavaScript filtering and Node tests |

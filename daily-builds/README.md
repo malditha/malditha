@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 80 / 100 complete
+**Progress:** 81 / 100 complete
 
-`████████████████████████████████████████████████████████████████████████████ 80%`
+`█████████████████████████████████████████████████████████████████████████████ 81%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -131,3 +131,6 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 
 
 | 080 | [Backup Encryption Checklist](./day-080-backup-encryption-checklist) | Defensive JSON validation, privacy-conscious data minimization, deterministic security control evaluation and Python tests | Complete |
+
+
+| 081 | [Command Palette UI](./day-081-command-palette-ui) | Accessible dialog and listbox semantics, keyboard focus management, responsive CSS, pure JavaScript filtering and Node tests | Complete |
