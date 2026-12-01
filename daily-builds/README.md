@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 81 / 100 complete
+**Progress:** 82 / 100 complete
 
-`█████████████████████████████████████████████████████████████████████████████ 81%`
+`█████████████████████████████████████████████████████████████████████████████ 82%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -134,3 +134,5 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 
 
 | 081 | [Command Palette UI](./day-081-command-palette-ui) | Accessible dialog and listbox semantics, keyboard focus management, responsive CSS, pure JavaScript filtering and Node tests | Complete |
+
+| 082 | [Empty State Gallery](./day-082-empty-state-gallery) | Semantic UI, recovery actions, state selection and Node tests | Complete |

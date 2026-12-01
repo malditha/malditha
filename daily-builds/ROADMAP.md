@@ -88,7 +88,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 079 | Nov 28, 2026 | Session Timeout Calculator | Security & privacy | Complete |
 | 080 | Nov 29, 2026 | Backup Encryption Checklist | Security & privacy | Complete |
 | 081 | Nov 30, 2026 | Command Palette UI | UI engineering & accessibility | Complete |
-| 082 | Nov 20, 2026 | Empty State Gallery | UI engineering & accessibility | Planned |
+| 082 | Dec 01, 2026 | Empty State Gallery | UI engineering & accessibility | Complete |
 | 083 | Nov 21, 2026 | Loading State Lab | UI engineering & accessibility | Planned |
 | 084 | Nov 22, 2026 | Responsive Type Scale | UI engineering & accessibility | Planned |
 | 085 | Nov 23, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Planned |
