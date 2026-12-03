@@ -90,7 +90,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 081 | Nov 30, 2026 | Command Palette UI | UI engineering & accessibility | Complete |
 | 082 | Dec 01, 2026 | Empty State Gallery | UI engineering & accessibility | Complete |
 | 083 | Dec 02, 2026 | Loading State Lab | UI engineering & accessibility | Complete |
-| 084 | Nov 22, 2026 | Responsive Type Scale | UI engineering & accessibility | Planned |
+| 084 | Dec 03, 2026 | Responsive Type Scale | UI engineering & accessibility | Complete |
 | 085 | Nov 23, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Planned |
 | 086 | Nov 24, 2026 | Accessible Modal | UI engineering & accessibility | Planned |
 | 087 | Nov 25, 2026 | Toast Queue | UI engineering & accessibility | Planned |
