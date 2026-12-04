@@ -91,7 +91,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 082 | Dec 01, 2026 | Empty State Gallery | UI engineering & accessibility | Complete |
 | 083 | Dec 02, 2026 | Loading State Lab | UI engineering & accessibility | Complete |
 | 084 | Dec 03, 2026 | Responsive Type Scale | UI engineering & accessibility | Complete |
-| 085 | Nov 23, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Planned |
+| 085 | Dec 04, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Complete |
 | 086 | Nov 24, 2026 | Accessible Modal | UI engineering & accessibility | Planned |
 | 087 | Nov 25, 2026 | Toast Queue | UI engineering & accessibility | Planned |
 | 088 | Nov 26, 2026 | Data Table Filters | UI engineering & accessibility | Planned |

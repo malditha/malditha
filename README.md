@@ -30,7 +30,7 @@
 
 One small, original project built in public each day—working code, documentation, and tests when applicable. No client code, copied tutorials, empty placeholders, or contribution farming.
 
-**Progress:** Day 084 of 100 · August 31–December 8, 2026
+**Progress:** Day 085 of 100 · August 31–December 8, 2026
 
 | Day | Project | Focus |
 | --- | --- | --- |
@@ -166,3 +166,5 @@ sharing   → honest work without exposing private client code
 | 083 | [Loading State Lab](./daily-builds/day-083-loading-state-lab) | State transitions, cancellation, accessible feedback and Node tests |
 
 | 084 | [Responsive Type Scale](./daily-builds/day-084-responsive-type-scale) | Linear interpolation, CSS clamp/rem/vw, responsive forms and Node tests |
+
+| 085 | [Keyboard Shortcut Mapper](./daily-builds/day-085-keyboard-shortcut-mapper) | Shortcut normalization, duplicate detection, semantic UI and Node tests |

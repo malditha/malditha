@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 84 / 100 complete
+**Progress:** 85 / 100 complete
 
-`████████████████████████████████████████████████████████████████████████████████████ 84%`
+`█████████████████████████████████████████████████████████████████████████████████████ 85%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -140,3 +140,5 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 | 083 | [Loading State Lab](./day-083-loading-state-lab) | State transitions, cancellation, stale-result guards, accessible feedback and Node tests | Complete |
 
 | 084 | [Responsive Type Scale](./day-084-responsive-type-scale) | Linear interpolation, CSS clamp/rem/vw, responsive forms and Node tests | Complete |
+
+| 085 | [Keyboard Shortcut Mapper](./day-085-keyboard-shortcut-mapper) | Shortcut normalization, duplicate detection, semantic forms/tables and Node tests | Complete |
