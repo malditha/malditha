@@ -93,7 +93,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 084 | Dec 03, 2026 | Responsive Type Scale | UI engineering & accessibility | Complete |
 | 085 | Dec 04, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Complete |
 | 086 | Dec 05, 2026 | Accessible Modal | UI engineering & accessibility | Complete |
-| 087 | Nov 25, 2026 | Toast Queue | UI engineering & accessibility | Planned |
+| 087 | Dec 06, 2026 | Toast Queue | UI engineering & accessibility | Complete |
 | 088 | Nov 26, 2026 | Data Table Filters | UI engineering & accessibility | Planned |
 | 089 | Nov 27, 2026 | Kanban Mini | UI engineering & accessibility | Planned |
 | 090 | Nov 28, 2026 | Design Token Viewer | UI engineering & accessibility | Planned |

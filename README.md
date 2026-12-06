@@ -30,7 +30,7 @@
 
 One small, original project built in public each day—working code, documentation, and tests when applicable. No client code, copied tutorials, empty placeholders, or contribution farming.
 
-**Progress:** Day 086 of 100 · August 31–December 8, 2026
+**Progress:** Day 087 of 100 · August 31–December 8, 2026
 
 | Day | Project | Focus |
 | --- | --- | --- |
@@ -170,3 +170,5 @@ sharing   → honest work without exposing private client code
 | 085 | [Keyboard Shortcut Mapper](./daily-builds/day-085-keyboard-shortcut-mapper) | Shortcut normalization, duplicate detection, semantic UI and Node tests |
 
 | 086 | [Accessible Modal](./daily-builds/day-086-accessible-modal) | Native dialogs, focus lifecycle, draft state, validation and Node tests |
+
+| 087 | [Toast Queue](./daily-builds/day-087-toast-queue) | Immutable queues, bounded input, notification lifetime and Node tests |
