@@ -1,0 +1,4 @@
+import {rows,filterRows} from "./filters.mjs";
+const form=document.querySelector("#filters"),query=document.querySelector("#query"),category=document.querySelector("#category"),state=document.querySelector("#state"),body=document.querySelector("#results");
+function render(){const result=filterRows(rows,{query:query.value,category:category.value,status:state.value});body.replaceChildren();for(const row of result){const tr=document.createElement("tr");for(const key of ["name","category","status"]){const cell=document.createElement(key==="name"?"th":"td");if(key==="name")cell.scope="row";cell.textContent=row[key];tr.append(cell);}body.append(tr);}document.querySelector("#count").textContent=result.length+" of "+rows.length+" records shown.";document.querySelector("#empty").hidden=result.length>0;}
+form.onsubmit=e=>e.preventDefault();form.oninput=render;form.onchange=render;form.onreset=()=>{setTimeout(render,0);};render();

@@ -94,7 +94,7 @@ This is the working sequence for the challenge. A project may be refined when a 
 | 085 | Dec 04, 2026 | Keyboard Shortcut Mapper | UI engineering & accessibility | Complete |
 | 086 | Dec 05, 2026 | Accessible Modal | UI engineering & accessibility | Complete |
 | 087 | Dec 06, 2026 | Toast Queue | UI engineering & accessibility | Complete |
-| 088 | Nov 26, 2026 | Data Table Filters | UI engineering & accessibility | Planned |
+| 088 | Dec 07, 2026 | Data Table Filters | UI engineering & accessibility | Complete |
 | 089 | Nov 27, 2026 | Kanban Mini | UI engineering & accessibility | Planned |
 | 090 | Nov 28, 2026 | Design Token Viewer | UI engineering & accessibility | Planned |
 | 091 | Nov 29, 2026 | Micro CRM | Portfolio capstones | Planned |

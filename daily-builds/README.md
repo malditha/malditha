@@ -2,9 +2,9 @@
 
 One small, original and complete project per day—from **August 31 through December 8, 2026**.
 
-**Progress:** 87 / 100 complete
+**Progress:** 88 / 100 complete
 
-`███████████████████████████████████████████████████████████████████████████████████████ 87%`
+`████████████████████████████████████████████████████████████████████████████████████████ 88%`
 
 [View the complete Day 001–100 project roadmap →](./ROADMAP.md)
 
@@ -146,3 +146,5 @@ The challenge rotates through TypeScript and JavaScript, Python, Frappe/ERPNext,
 | 086 | [Accessible Modal](./day-086-accessible-modal) | Native dialog semantics, focus lifecycle, draft state, validation and Node tests | Complete |
 
 | 087 | [Toast Queue](./day-087-toast-queue) | Immutable FIFO state, capacity validation, notification lifetime and Node tests | Complete |
+
+| 088 | [Data Table Filters](./day-088-data-table-filters) | Filter intersections, stable data handling, semantic tables and Node tests | Complete |
