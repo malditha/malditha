@@ -1,0 +1,7 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kanban Mini</title><link rel="stylesheet" href="styles.css">
+<body><main><h1>Kanban Mini</h1><p>Track a small task list. Move tasks with the column selector; no dragging required.</p>
+<p>Tasks stay in this tab only. Reloading clears the board.</p>
+<form id="add"><label for="title">Task title</label><input id="title" required maxlength="120" autocomplete="off"><button>Add task</button></form>
+<p id="status" role="status" aria-live="polite"></p><div id="board"></div></main><script type="module" src="app.mjs"></script></body></html>

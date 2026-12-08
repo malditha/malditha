@@ -30,7 +30,7 @@
 
 One small, original project built in public each day—working code, documentation, and tests when applicable. No client code, copied tutorials, empty placeholders, or contribution farming.
 
-**Progress:** Day 088 of 100 · August 31–December 8, 2026
+**Progress:** Day 089 of 100 · August 31–December 8, 2026
 
 | Day | Project | Focus |
 | --- | --- | --- |
@@ -174,3 +174,5 @@ sharing   → honest work without exposing private client code
 | 087 | [Toast Queue](./daily-builds/day-087-toast-queue) | Immutable queues, bounded input, notification lifetime and Node tests |
 
 | 088 | [Data Table Filters](./daily-builds/day-088-data-table-filters) | Filter intersections, semantic tables, responsive overflow and Node tests |
+
+| 089 | [Kanban Mini](./daily-builds/day-089-kanban-mini/) | UI engineering & accessibility | Complete |

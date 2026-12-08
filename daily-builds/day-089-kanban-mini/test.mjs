@@ -1,0 +1,12 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {addTask, moveTask, removeTask} from './model.mjs';
+const initial = [{id:'a', title:'Review copy', column:'Todo'}];
+test('adds a trimmed task to Todo',()=>assert.deepEqual(addTask([], ' Test ', 'b'),[{id:'b',title:'Test',column:'Todo'}]));
+test('rejects blank titles',()=>assert.throws(()=>addTask([], '   ', 'b')));
+test('enforces title limit',()=>{assert.equal(addTask([], 'x'.repeat(120),'b')[0].title.length,120);assert.throws(()=>addTask([], 'x'.repeat(121),'b'));});
+test('rejects duplicate IDs',()=>assert.throws(()=>addTask(initial,'Other','a')));
+test('moves a task without mutating original',()=>{const result=moveTask(initial,'a','Done');assert.equal(result[0].column,'Done');assert.equal(initial[0].column,'Todo');});
+test('rejects invalid destinations and missing tasks',()=>{assert.throws(()=>moveTask(initial,'a','Lost'));assert.throws(()=>moveTask(initial,'missing','Doing'));});
+test('removes only selected task',()=>{const tasks=addTask(initial,'Second','b');assert.deepEqual(removeTask(tasks,'b'),initial);assert.equal(tasks.length,2);});
+test('rejects removing missing task',()=>assert.throws(()=>removeTask(initial,'missing')));
